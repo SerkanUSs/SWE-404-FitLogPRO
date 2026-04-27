@@ -1,11 +1,27 @@
-# Sample Snack app
+# 🏅 FitLog Pro: Advanced Sports & Calorie Tracker
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+## About The Project
+FitLog Pro is a comprehensive mobile application developed using **React Native (Expo)**. Unlike standard activity trackers that use flat multipliers, FitLog Pro utilizes a scientific **Net Calorie Algorithm** based on Metabolic Equivalent of Task (MET) values and user weight. 
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+Users can dynamically log both their daily sports activities and food consumption to calculate their exact caloric deficit or surplus.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## 🚀 Key Features
+* **Dual-Entry System:** Seamlessly switch between logging workouts (Burned Calories) and meals (Consumed Calories).
+* **Scientific Accuracy:** Calculates energy expenditure using the formula: `Calories = MET × Weight (kg) × Duration (hrs)`.
+* **Dynamic Analytics Dashboard:** Instantly visualizes total consumed calories, total burned calories, and the net calorie balance.
+* **Custom State Navigation:** Lightweight and fast tab navigation built entirely with React Hooks (`useState`).
+* **Responsive UI:** Modern, platform-safe design featuring a custom Galatasaray (Yellow/Red) theme.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+## 💻 Technologies Used
+* **Frontend:** React Native, Expo
+* **State Management:** React Hooks
+* **Architecture:** Component-Based / MVVM approach
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## 📱 How to Run
+This project was developed via Expo Snack. To run the app on your physical device:
+1. Download the **Expo Go** app on your iOS or Android device.
+2. Open the project code in [Expo Snack](https://snack.expo.dev/).
+3. Scan the generated QR code using the Expo Go app.
+
+---
+*Developed by Serkan Ayhan for the SWE-404 Mobile Application Development Course.*
